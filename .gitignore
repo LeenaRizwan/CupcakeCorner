@@ -1,0 +1,46 @@
+# License and legal documents (local only)
+LICENSE
+LICENSE.*
+LICENCE
+LICENCE.*
+COPYING
+NOTICE
+LEGAL
+*.license
+
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.p12
+*.mobileprovision
+secrets/
+Secrets/
+**/Secrets.swift
+ApiKeys.swift
+Config.private.swift
+**/LocalConfig.*
+
+# Xcode user-specific
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+DerivedData/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Build artifacts
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+Packages/
+Package.pins
+Package.resolved
